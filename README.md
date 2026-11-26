@@ -10,6 +10,8 @@ SCOPE: Business, Education, Societal Work, Bioethics, Information Science, Knowl
 NEXT REVIEW: Pending collaborative iteration at workstation
 CHANGELOG v0.1 → v0.2: Added scientific grounding, sociological context, and knowledge-work practice layers to each pillar; added Pillar 5 (Information Science & Document Stewardship); added open questions and review protocol. No v0.1 principle was removed; several were sharpened or given sharper boundaries where evidence demands it.
 
+> 📜 **Lineage note:** The original v0.1 working draft is preserved as a historical archive in [`history/MASTER-DRAFT-v0.1.md`](history/MASTER-DRAFT-v0.1.md). No v0.1 principle was removed — see the versioning note below.
+
 ---
 
 VERSIONING NOTE
