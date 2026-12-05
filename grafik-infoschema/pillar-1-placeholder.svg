@@ -17,7 +17,7 @@
   <path d="M281 168 l22 -14 M281 190 l34 -22 M295 206 l30 -19" stroke="#555" stroke-width="1.2" opacity=".8"/>
   <!-- the person: radiant violet figure -->
   <g>
-    <circle cx="120" cy="96" r="34" r="34" fill="none"/>
+    <circle cx="120" cy="96" r="34" fill="none"/>
     <circle cx="120" cy="72" r="16" fill="#6d4aff"/>
     <path d="M120 92 Q92 110 92 142 Q92 158 104 164 M120 92 Q148 110 148 142 Q148 158 136 164" fill="none" stroke="#6d4aff" stroke-width="8" stroke-linecap="round"/>
     <!-- radiance: awareness frequency -->
