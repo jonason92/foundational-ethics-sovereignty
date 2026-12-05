@@ -78,3 +78,42 @@ footer a{color:var(--violet-soft);text-decoration:none;border-bottom:1px dotted 
 footer .close{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--text-dim);max-width:60ch;margin:1.6rem auto 0}
 .sig{margin-top:1.6rem;color:var(--gold);font-family:var(--mono);font-size:.7rem;letter-spacing:.3em}
 @media(max-width:640px){.pillar-head{flex-direction:column;gap:.3rem}nav.pillar-nav{gap:.1rem}nav.pillar-nav a{padding:.4rem .6rem;font-size:.7rem}}
+
+/* ===== Grafik-InfoSchema: embedded pillar schemata ===== */
+.pillar-figure {
+  margin: 2rem auto 2.5rem;
+  max-width: 560px;
+  padding: 1.25rem 1.25rem .75rem;
+  background: rgba(20,15,32,.55);
+  border: 1px solid rgba(201,162,75,.25);
+  border-radius: 12px;
+}
+.pillar-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.pillar-figure figcaption {
+  margin-top: .75rem;
+  font-size: .82rem;
+  line-height: 1.45;
+  color: rgba(232,228,240,.65);
+  font-style: italic;
+  text-align: center;
+}
+/* reduced-motion users get no animations anywhere — existing sigil rule assumed; figures are static */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* ===== Hero mandala ===== */
+.hero-mandala {
+  margin: 1.75rem auto 1rem;
+  max-width: 300px;
+}
+.hero-mandala img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
