@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pillar I — The Temporal Placeholder: the person is not the paper;
+     the ID serves the person, never the reverse. Language-neutral. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" width="460" height="260" role="img" aria-labelledby="p1 p1d">
+  <title id="p1">The temporal placeholder</title>
+  <desc id="p1d">Left: a violet human figure radiating awareness. Right: a grey ID card on a societal grid. Top arrow from card to person labelled as service; bottom reverse arrow crossed out.</desc>
+  <!-- societal grid -->
+  <g stroke="#3a3348" stroke-width="1" opacity=".6">
+    <path d="M270 20 V240 M330 20 V240 M390 20 V240 M270 60 H440 M270 110 H440 M270 160 H440 M270 210 H440"/>
+  </g>
+  <rect x="264" y="56" width="176" height="112" rx="6" fill="#221a30" stroke="#555" stroke-width="1.5"/>
+  <!-- the paper: dashed outline ID card -->
+  <rect x="288" y="72" width="128" height="80" rx="6" fill="#1a1523" stroke="#c9a24b" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <circle cx="312" cy="96" r="9" fill="none" stroke="#888" stroke-width="1.5"/>
+  <path d="M300 132 h24" stroke="#888" stroke-width="2"/>
+  <path d="M332 90 h60 M332 104 h60 M332 118 h44" stroke="#888" stroke-width="2" opacity=".7"/>
+  <path d="M281 168 l22 -14 M281 190 l34 -22 M295 206 l30 -19" stroke="#555" stroke-width="1.2" opacity=".8"/>
+  <!-- the person: radiant violet figure -->
+  <g>
+    <circle cx="120" cy="96" r="34" r="34" fill="none"/>
+    <circle cx="120" cy="72" r="16" fill="#6d4aff"/>
+    <path d="M120 92 Q92 110 92 142 Q92 158 104 164 M120 92 Q148 110 148 142 Q148 158 136 164" fill="none" stroke="#6d4aff" stroke-width="8" stroke-linecap="round"/>
+    <!-- radiance: awareness frequency -->
+    <g stroke="#8f6fff" stroke-width="2" opacity=".8" stroke-linecap="round">
+      <path d="M120 46 V30 M84 62 L70 50 M156 62 L170 50 M74 100 H56 M166 100 H184"/>
+    </g>
+    <circle cx="120" cy="70" r="30" fill="none" stroke="#8f6fff" stroke-width="1" opacity=".5" stroke-dasharray="2 4"/>
+  </g>
+  <!-- top arrow: ID serves the person -->
+  <path d="M262 40 H150" stroke="#c9a24b" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M150 40 l16 -7 v14 z" fill="#c9a24b"/>
+  <circle cx="206" cy="40" r="6" fill="#1a1523" stroke="#c9a24b" stroke-width="1.5"/>
+  <!-- bottom arrow: forbidden reverse -->
+  <path d="M150 226 H262" stroke="#883344" stroke-width="3" stroke-linecap="round" fill="none" opacity=".85"/>
+  <path d="M262 226 l-16 -7 v14 z" fill="#883344" opacity=".85"/>
+  <g stroke="#e8e4f0" stroke-width="3.5" stroke-linecap="round">
+    <path d="M196 214 L216 238 M216 214 L196 238"/>
+  </g>
+</svg>
