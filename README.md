@@ -322,6 +322,18 @@ House, J. (2003). "English as a lingua franca: A threat to multilingualism?" *Jo
 
 ---
 
+## DIVISION LAYERS (Sparten)
+
+Division-specific ethics layers live in `sparten/`. First division:
+**BibLioSum** (`sparten/bibliosum/`) — the collectible book-card project and
+the emerging sovereign library system: the seven pillars applied to the
+library-and-card craft, plus bibliographic honesty, art-respects-the-work,
+accessibility, sovereign infrastructure, and living collection criteria.
+Status: active development, v0.1-draft. Sponsorship welcome under Pillar IV
+terms (support serves the work, never buys control).
+
+---
+
 ## OPEN QUESTIONS (Held for Future Versions)
 
 1. How does the stewardship ledger handle irreconcilable value conflicts (ecological cost vs. community employment)?
