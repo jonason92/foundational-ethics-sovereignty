@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pillar V — Documents as living lineage: version tree; ancestors remain readable. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" width="460" height="260" role="img" aria-labelledby="p5 p5d">
+  <title id="p5">The living lineage of documents</title>
+  <desc id="p5d">A branching version tree growing rightward and upward. Old nodes remain outlined and visible (archived ancestors); the current node glows violet; ancestors dotted but present.</desc>
+  <!-- time axis -->
+  <path d="M40 220 H430" stroke="#555" stroke-width="1.5"/>
+  <path d="M430 220 l-10 -5 v10 z" fill="#555"/>
+  <!-- trunk & branches -->
+  <g fill="none" stroke="#8f6fff" stroke-width="2">
+    <path d="M60 200 Q130 180 200 150"/>
+    <path d="M200 150 Q250 130 300 100"/>
+    <path d="M300 100 Q340 80 380 56"/>
+    <path d="M200 150 Q240 160 280 168"/>
+  </g>
+  <!-- ancestor nodes: archived but readable (dotted outlines) -->
+  <g>
+    <circle cx="60" cy="200" r="13" fill="#1a1523" stroke="#c9a24b" stroke-width="2" stroke-dasharray="2 3"/>
+    <circle cx="130" cy="180" r="0"/>
+    <circle cx="200" cy="150" r="15" fill="#1a1523" stroke="#c9a24b" stroke-width="2" stroke-dasharray="2 3"/>
+    <circle cx="280" cy="168" r="13" fill="#1a1523" stroke="#c9a24b" stroke-width="2" stroke-dasharray="2 3"/>
+  </g>
+  <!-- archive box below ancestors -->
+  <g fill="none" stroke="#555" stroke-width="1.8">
+    <rect x="168" y="204" width="64" height="26" rx="3"/>
+    <path d="M168 212 h64 M178 204 v-6 h44 v6"/>
+  </g>
+  <!-- dashed line from ancestor into archive: memory kept -->
+  <path d="M200 165 V204" stroke="#555" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <!-- current node: alive -->
+  <circle cx="300" cy="100" r="16" fill="#6d4aff"/>
+  <circle cx="300" cy="100" r="24" fill="none" stroke="#8f6fff" stroke-width="1.5" opacity=".6"/>
+  <circle cx="300" cy="100" r="32" fill="none" stroke="#6d4fff" stroke-width="1" opacity=".3"/>
+  <!-- future node: open -->
+  <circle cx="380" cy="56" r="13" fill="none" stroke="#c9a24b" stroke-width="2" stroke-dasharray="5 4"/>
+  <g stroke="#c9a24b" stroke-width="1.8" stroke-linecap="round">
+    <path d="M380 36 V26 M370 46 L362 38 M390 46 L398 38"/>
+  </g>
+  <!-- river hint beneath: the river analogy -->
+  <path d="M40 238 Q110 228 180 238 T320 238 T440 238" fill="none" stroke="#6d4fff" stroke-width="1.5" opacity=".4"/>
+</svg>

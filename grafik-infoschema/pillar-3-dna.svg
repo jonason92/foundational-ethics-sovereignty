@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pillar III — DNA as sanctuary: the institutional red line around the temple. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" width="460" height="260" role="img" aria-labelledby="p3 p3d">
+  <title id="p3">The temple of DNA and the institutional red line</title>
+  <desc id="p3d">Center: a temple arch sheltering a double helix. Around it a gold protective circle. Outside: grey institutional blocks with arrows toward the temple, each barred by a red line.</desc>
+  <!-- societal blocks left/right -->
+  <g fill="none" stroke="#555" stroke-width="1.8">
+    <rect x="30" y="60" width="52" height="34" rx="3"/>
+    <rect x="30" y="110" width="52" height="34" rx="3"/>
+    <rect x="378" y="60" width="52" height="34" rx="3"/>
+    <rect x="378" y="110" width="52" height="34" rx="3"/>
+  </g>
+  <g stroke="#555" stroke-width="1.5" opacity=".8">
+    <path d="M42 72 h28 M42 82 h20 M42 67 h12"/>
+    <path d="M42 122 h28 M42 132 h20"/>
+    <path d="M390 72 h28 M390 82 h20"/>
+    <path d="M390 122 h28 M390 132 h20"/>
+  </g>
+  <!-- arrows toward temple, barred -->
+  <g stroke="#883344" stroke-width="3" stroke-linecap="round">
+    <path d="M96 77 L156 77 M96 127 L156 127"/>
+    <path d="M364 77 L304 77 M364 127 L304 77"/>
+    <path d="M118 65 L134 89 M134 65 L118 89"/>
+    <path d="M118 115 L134 139 M134 115 L118 139"/>
+    <path d="M342 65 L326 89 M326 65 L342 89"/>
+    <path d="M342 115 L326 139 M326 115 L342 139"/>
+  </g>
+  <!-- protective gold circle -->
+  <circle cx="230" cy="130" r="78" fill="none" stroke="#c9a24b" stroke-width="2.5"/>
+  <circle cx="230" cy="130" r="86" fill="none" stroke="#c9a24b" stroke-width="1" opacity=".5" stroke-dasharray="3 5"/>
+  <!-- temple arch -->
+  <path d="M178 172 A52 52 0 0 1 282 172" fill="none" stroke="#c9a24b" stroke-width="3"/>
+  <path d="M172 172 H288" stroke="#c9a24b" stroke-width="3" stroke-linecap="round"/>
+  <!-- double helix -->
+  <g transform="translate(230,104)">
+    <path d="M-16 -28 Q16 -14 -16 0 Q16 14 -16 28 M16 -28 Q-16 -14 16 0 Q-16 14 16 28" fill="none" stroke="#e8e4f0" stroke-width="2.5"/>
+    <g stroke="#8f6fff" stroke-width="1.8">
+      <path d="M-8 -24 L8 -18 M8 -10 L-8 -4 M-8 4 L8 10 M8 18 L-8 24"/>
+    </g>
+  </g>
+  <!-- glow of sanctity -->
+  <circle cx="230" cy="130" r="60" fill="#6d4aff" opacity=".08"/>
+</svg>

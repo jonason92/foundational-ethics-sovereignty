@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pillar VI — Machines as instruments: human hand governs the tool; output passes the verification gate. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" width="460" height="260" role="img" aria-labelledby="p6 p6d">
+  <title id="p6">Machines as accountable instruments</title>
+  <desc id="p6d">Left: a human hand (violet) holding a gear-tool. Center: machine emits speech-bubble output. Right: a gate labeled by checkmarks and crosses; only verified output passes to the document. -->
+  </desc>
+  <!-- human hand holding tool -->
+  <g transform="translate(90,130)">
+    <path d="M-36 34 Q-44 10 -30 -2 Q-16 -14 2 -8" fill="none" stroke="#6d4aff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M2 -8 Q20 -2 22 14 Q22 30 6 34 Q-14 38 -36 34" fill="none" stroke="#6d4aff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="30" cy="-20" r="17" fill="none" stroke="#8f6fff" stroke-width="2.5"/>
+    <circle cx="30" cy="-20" r="5" fill="#8f6fff"/>
+    <g stroke="#8f6fff" stroke-width="2.5" stroke-linecap="round">
+      <path d="M30 -37 V-45 M30 -3 V5 M13 -20 H5 M47 -20 H55 M18 -32 L12 -38 M42 -8 L48 -2 M18 -8 L12 -2 M42 -32 L48 -38"/>
+    </g>
+  </g>
+  <!-- output stream from tool -->
+  <g stroke="#8f6fff" stroke-width="2" fill="none" stroke-dasharray="4 5">
+    <path d="M150 96 Q186 84 214 84"/>
+    <path d="M150 116 Q186 108 214 106"/>
+    <path d="M150 136 Q186 132 214 128"/>
+  </g>
+  <!-- speech bubble: machine output (mixed true/false marks) -->
+  <g transform="translate(240,106)">
+    <path d="M-26 -34 H26 Q34 -34 34 -26 V22 Q34 30 26 30 H-6 L-18 42 L-16 30 H-26 Q-34 30 -34 22 V-26 Q-34 -34 -26 -34 z" fill="#1a1523" stroke="#555" stroke-width="2"/>
+    <!-- check mark (good) -->
+    <path d="M-22 -16 l6 7 l12 -14" fill="none" stroke="#8f6fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- cross mark (hallucination) -->
+    <g stroke="#883344" stroke-width="3" stroke-linecap="round">
+      <path d="M6 -20 L20 -6 M20 -20 L6 -6"/>
+    </g>
+    <!-- another check -->
+    <path d="M-22 6 l6 7 l12 -14" fill="none" stroke="#8f6fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- question mark (unverified) -->
+    <path d="M10 4 q8 -2 8 -8 q0 -8 -8 -8 q-7 0 -7 7" fill="none" stroke="#c9a24b" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="11" cy="14" r="1.8" fill="#c9a24b"/>
+  </g>
+  <!-- verification gate -->
+  <g>
+    <path d="M310 44 V196" stroke="#c9a24b" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M330 44 V196" stroke="#c9a24b" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M308 44 H332" stroke="#c9a24b" stroke-width="3.5"/>
+    <path d="M320 44 V30 l7 7 z" fill="#c9a24b"/>
+  </g>
+  <!-- passed: check enters document -->
+  <path d="M332 90 H370" stroke="#8f6fff" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M376 90 l-8 -4 v8 z" fill="#8f6fff"/>
+  <!-- blocked: cross stopped at gate -->
+  <g stroke="#883344" stroke-width="2.5" stroke-linecap="round">
+    <path d="M332 130 H354"/>
+    <path d="M344 122 L356 138 M356 122 L344 138"/>
+  </g>
+  <!-- document: verified -->
+  <g transform="translate(398,130)">
+    <rect x="-26" y="-42" width="52" height="66" rx="3" fill="#1a1523" stroke="#c9a24b" stroke-width="2"/>
+    <path d="M-18 -30 h26 M-18 -18 h36 M-18 -6 h30 M-18 6 h36 M-18 18 h20" stroke="#e8e4f0" stroke-width="1.6" opacity=".8"/>
+    <path d="M-2 22 l6 5 l10 -12" fill="none" stroke="#8f6fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

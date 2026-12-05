@@ -27,6 +27,11 @@ Every text pillar will receive one or more schematic drawings — an **internati
 |---|---|---|
 | `pillar-1-placeholder.svg` | The temporal placeholder: person ≠ paper; ID serves the person, never the reverse | 1.2 / 1.4 |
 | `pillar-0-mandala.svg` | The six pillars arranged as a living mandala — the framework at a glance | overview |
+| `pillar-2-memory.svg` | Film reel rejected; memory as living resonance waves | 2.1–2.3 |
+| `pillar-3-dna.svg` | The DNA temple inside the consent circle; institutional arrows barred | 3.4 / 3.5 |
+| `pillar-4-economy.svg` | The dual ledger: coin-book and life-book held in balance | 4.4 / 4.7 |
+| `pillar-5-lineage.svg` | Version tree with archived ancestors and open future node | 5.1–5.2 |
+| `pillar-6-machine.svg` | Human hand governs the tool; output passes the verification gate | 6.1–6.4 |
 
 ## Caption Files
 
@@ -34,6 +39,11 @@ Each schema gets a caption table in four languages:
 
 - `captions/pillar-1-placeholder.caption.md`
 - `captions/pillar-0-mandala.caption.md`
+- `captions/pillar-2-memory.caption.md`
+- `captions/pillar-3-dna.caption.md`
+- `captions/pillar-4-economy.caption.md`
+- `captions/pillar-5-lineage.caption.md`
+- `captions/pillar-6-machine.caption.md`
 
 ## Provenance
 

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pillar II — Memory is not playback: film reel (crossed) vs. living resonance waves. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" width="460" height="260" role="img" aria-labelledby="p2 p2d">
+  <title id="p2">Memory is not playback</title>
+  <desc id="p2d">Left: a film reel with play triangle, crossed out. Right: concentric resonance waves emanating from an open eye. Between them an arrow of transformation.</desc>
+  <!-- LEFT: film reel (grey, crossed) -->
+  <g transform="translate(100,130)">
+    <circle r="52" fill="none" stroke="#777" stroke-width="2.5"/>
+    <circle r="14" fill="#777"/>
+    <circle cx="-30" cy="-30" r="9" fill="#1a1523" stroke="#777" stroke-width="2"/>
+    <circle cx="30" cy="-30" r="9" fill="#1a1523" stroke="#777" stroke-width="2"/>
+    <circle cx="-30" cy="30" r="9" fill="#1a1523" stroke="#777" stroke-width="2"/>
+    <circle cx="30" cy="30" r="9" fill="#1a1523" stroke="#777" stroke-width="2"/>
+    <!-- play triangle -->
+    <path d="M-6 -10 L12 0 L-6 10 z" fill="#777"/>
+    <!-- strike-through -->
+    <g stroke="#e8e4f0" stroke-width="4" stroke-linecap="round">
+      <path d="M-62 -62 L62 62"/>
+    </g>
+    <circle r="58" fill="none" stroke="#883344" stroke-width="2.5" stroke-dasharray="8 6"/>
+  </g>
+  <!-- transformation arrow -->
+  <path d="M176 130 H258" stroke="#8f6fff" stroke-width="3" stroke-linecap="round" fill="none" stroke-dasharray="2 7"/>
+  <path d="M262 130 l-16 -8 v16 z" fill="#8f6fff"/>
+  <!-- RIGHT: living resonance from an eye -->
+  <g transform="translate(340,130)">
+    <!-- eye -->
+    <path d="M-40 0 Q0 -34 40 0 Q0 34 -40 0 z" fill="none" stroke="#e8e4f0" stroke-width="2.5"/>
+    <circle r="10" fill="#6d4aff"/>
+    <circle r="4" fill="#f7f4ef"/>
+    <!-- resonance rings, alive -->
+    <circle r="30" fill="none" stroke="#c9a24b" stroke-width="1.5" opacity=".9"/>
+    <circle r="44" fill="none" stroke="#8f6fff" stroke-width="1.5" opacity=".7"/>
+    <circle r="58" fill="none" stroke="#6d4aff" stroke-width="1.5" opacity=".5"/>
+    <circle r="72" fill="none" stroke="#6d4aff" stroke-width="1.2" opacity=".3"/>
+    <!-- small sparkle: each access rewrites -->
+    <g stroke="#c9a24b" stroke-width="1.8" stroke-linecap="round">
+      <path d="M-52 -40 l6 -6 M52 -40 l-6 -6 M-52 40 l6 6 M52 40 l-6 6"/>
+    </g>
+  </g>
+</svg>
