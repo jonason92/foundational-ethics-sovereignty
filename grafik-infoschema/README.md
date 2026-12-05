@@ -32,6 +32,7 @@ Every text pillar will receive one or more schematic drawings — an **internati
 | `pillar-4-economy.svg` | The dual ledger: coin-book and life-book held in balance | 4.4 / 4.7 |
 | `pillar-5-lineage.svg` | Version tree with archived ancestors and open future node | 5.1–5.2 |
 | `pillar-6-machine.svg` | Human hand governs the tool; output passes the verification gate | 6.1–6.4 |
+| `pillar-7-language.svg` | Dialect spectrum vs. the flattening funnel of machine translation | 7.1–7.4 |
 
 ## Caption Files
 
@@ -44,6 +45,7 @@ Each schema gets a caption table in four languages:
 - `captions/pillar-4-economy.caption.md`
 - `captions/pillar-5-lineage.caption.md`
 - `captions/pillar-6-machine.caption.md`
+- `captions/pillar-7-language.caption.md`
 
 ## Provenance
 

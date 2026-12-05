@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Pillar VII — Language: dialect spectrum vs. the flattening funnel of machine translation. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" width="460" height="260" role="img" aria-labelledby="p7 p7d">
+  <title id="p7">Dialect spectrum and the machine funnel</title>
+  <desc id="p7d">Left: a tree of diverse language glyphs (violet nodes) rooted in a speaking mouth. Middle: a grey funnel that flattens all voices into one thin grey band. Right: violet human ear that listens beyond the funnel, hearing the living voices directly.</desc>
+  <!-- speaking community: tree of dialect nodes -->
+  <g transform="translate(70,130)">
+    <circle cx="-30" cy="-60" r="10" fill="#8f6fff"/>
+    <circle cx="0" cy="-70" r="10" fill="#6d4aff"/>
+    <circle cx="30" cy="-58" r="10" fill="#8f6fff"/>
+    <circle cx="-44" cy="-30" r="9" fill="#c9a24b"/>
+    <circle cx="-8" cy="-34" r="9" fill="#8f6fff"/>
+    <circle cx="24" cy="-22" r="9" fill="#6d4aff"/>
+    <circle cx="40" cy="-40" r="9" fill="#c9a24b"/>
+    <g stroke="#8f6fff" stroke-width="1.6" fill="none" opacity=".8">
+      <path d="M-30 -50 Q-40 -40 -44 -21 M0 -60 Q-10 -48 -8 -25 M30 -48 Q27 -34 24 -12 M-8 -25 Q10 -30 24 -12 M30 -48 Q38 -44 40 -31 M0 -60 Q18 -52 30 -48"/>
+    </g>
+    <!-- mouths speaking -->
+    <path d="M-38 6 Q-25 -2 -12 6 M-6 10 Q7 2 20 10 M-30 22 Q-16 14 -2 22" fill="none" stroke="#e8e4f0" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+  </g>
+  <!-- flowing voices toward the funnel -->
+  <g stroke="#8f6fff" stroke-width="1.8" fill="none" stroke-dasharray="3 5" opacity=".8">
+    <path d="M120 92 Q160 96 196 106"/>
+    <path d="M124 128 Q160 128 196 128"/>
+    <path d="M120 164 Q160 160 196 150"/>
+  </g>
+  <!-- the grey funnel: flattening machine translation -->
+  <g fill="none" stroke="#777" stroke-width="2.5">
+    <path d="M200 66 L276 118 L200 170 L326 118 z"/>
+  </g>
+  <g fill="none" stroke="#777" stroke-width="1.2" opacity=".6">
+    <path d="M214 80 L214 156 M228 94 L228 142 M242 106 L242 130 M256 114 L256 122"/>
+  </g>
+  <circle cx="326" cy="118" r="10" fill="#555"/>
+  <!-- the thinned output band -->
+  <path d="M338 118 H370" stroke="#777" stroke-width="3" stroke-linecap="round"/>
+  <!-- texts it produces: uniform grey lines -->
+  <g transform="translate(370,118)">
+    <rect x="-6" y="-26" width="40" height="52" rx="2" fill="#1a1523" stroke="#555" stroke-width="1.5"/>
+    <g stroke="#555" stroke-width="1.8"><path d="M0 -16 h28 M0 -8 h28 M0 0 h22 M0 8 h28 M0 16 h16"/></g>
+  </g>
+  <!-- the listening ear beside/above: receives the living voice directly -->
+  <g transform="translate(120,214)">
+    <path d="M-14 -12 Q-2 -26 12 -16 Q24 -8 18 4 Q12 14 0 16 Q-10 18 -14 10" fill="none" stroke="#c9a24b" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-2 -4 Q6 -8 10 -2" fill="none" stroke="#c9a24b" stroke-width="1.8"/>
+    <!-- sound waves reaching the ear -->
+    <g stroke="#8f6fff" stroke-width="1.6" fill="none" stroke-dasharray="2 4">
+      <path d="M-44 -10 Q-30 -16 -22 -10"/>
+      <path d="M-50 4 Q-34 -2 -22 2"/>
+    </g>
+  </g>
+</svg>
