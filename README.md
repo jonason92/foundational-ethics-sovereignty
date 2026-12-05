@@ -2,8 +2,10 @@
 
 **DOCUMENT VERSION:** v0.3 (scholarly expansion draft)
 **STATUS:** Foundational Principles – Under Development (Not Doctrine. Not Finished Manifesto.)
-**SCOPE:** Business, Education, Societal Work, Bioethics, Information Science, Knowledge Work, Machine Collaboration
+**SCOPE:** Business, Education, Societal Work, Bioethics, Information Science, Knowledge Work, Machine Collaboration, Language & Linguistics
 **RELATION TO PRIOR VERSIONS:** Builds on v0.1 (archived in `history/MASTER-DRAFT-v0.1.md`) and v0.2 (archived in `history/MASTER-DRAFT-v0.2.md`). No v0.1 or v0.2 principle was removed; each is here deepened with scholarly grounding. All boundary notes of v0.2 are preserved.
+**CHANGES v0.3 → v0.4-draft:** Pillar 7 (Language, Dialect & the Limits of Machine Translation) introduced — the dialect gap in machine translation, the shifted vantage point of non-native speakers, and language diversity as a carrier of high culture. New schema layer (Grafik-InfoSchema) accompanying the codex as language-neutral pictorial language. Status: draft until ratified.
+
 **CHANGES v0.2 → v0.3:** Formal citation apparatus added; Pillar 6 (Machine Collaboration & AI Stewardship) introduced; Review Protocol strengthened into a documented procedure; all pillars now carry a *Literature* section distinguishing (a) ethical commitment, (b) metaphor, and (c) testable claim.
 
 ---
@@ -283,6 +285,43 @@ European Union (2024). *Regulation (EU) 2024/1689 (Artificial Intelligence Act).
 
 ---
 
+## PILLAR 7 (NEW IN v0.4-draft): LANGUAGE, DIALECT & THE LIMITS OF MACHINE TRANSLATION
+
+*The Sajon ecosystem is multilingual by constitution — and it works with machines that translate. This pillar guards the thickness of language against its own tools.*
+
+### 7.1 The Dialect Gap
+
+Swiss German dialects are living proof that a language is not one voice but a chorus. And yet: machine translation systems, trained almost exclusively on written standard varieties, fail precisely where dialect begins — not from ill will, but from missing data and missing perception (Haddow et al. 2022). Dialect is the unseen province of MT: under-represented, under-written, under-modeled.
+
+### 7.2 The Non-Native Vantage Point
+
+A second asymmetry concerns the perception of non-native English speakers. For native speakers, English arrives as the language of childhood, smell, street, family — invisible and pre-reflected. For non-native speakers it is an acquired, dissected structure: deliberately learned, consciously built. This is not a deficiency. Non-native speakers often see the grammar more sharply than those who live inside it — but the *cadence*, the *carrying voice* of the language, can shift beyond what any explicit rule captures. Non-native understanding is thus not degraded perception; it is a shifted vantage point, with its own blind spots and its own lucidity.
+
+### 7.3 The Fluency Red Line
+
+Machine-translated fluency is never accepted as evidence of fidelity. A smooth sentence can still be a wrong sentence. Where dialect, register, or cultural nuance carries the meaning, only a native listener decides.
+
+### 7.4 Language Diversity as Carrier of High Culture
+
+Why does this belong in an ethics framework? Because language diversity is a carrier of high culture. When entire languages vanish, whole bodies of thought become inaccessible — and languages can degenerate, too: when a complex dialect is flattened into standard speech, subtle forms of feeling and wit — the entire register of a culture's way of being — atrophy. Humboldt recognized that the diversity of languages is the diversity of thought itself (1836; trans. Heath 1988). Where that spectrum narrows, civilization becomes thinner, whatever technology gains. *(Boundary note: the Humboldtian thesis is a philosophical commitment, not an empirical finding; the documented loss of computational support for low-resource varieties is the empirical floor beneath it.)*
+
+### 7.5 Educational Commitment (Living Multilingualism)
+
+We teach that English is a bridge, never an eraser (House 2003). Dialect is quoted as dialect; the machine is used where it serves and set aside where it flattens.
+
+### 7.6 Knowledge-Work Practice
+
+- Dialect and minority-language content is never silently normalized. Where a dialect is quoted, it stays dialect.
+- Machine-translated text carries a provenance mark: engine, source variety, human reviewer with dialect competence.
+- Where the machine cannot hear (dialect, idiom, cadence), a native or near-native listener adjudicates — never the model's fluency alone.
+- Machine translation itself is understood through the lens of Pillar 6: form is not meaning (Bender & Koller 2020), and the verification gate applies to translations as to any machine output.
+
+### Literature
+
+House, J. (2003). "English as a lingua franca: A threat to multilingualism?" *Journal of Sociolinguistics* 7(4). · Haddow, B., Bhatia, S., Herold, C., et al. (2022). "Survey of Low-Resource Machine Translation." *Computational Linguistics* 48(3). · Bender, E. M. & Koller, A. (2020). "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data." *Proc. ACL 58*. · von Humboldt, W. (1836). *Über die Verschiedenheit des menschlichen Sprachbaues und ihren Einfluss auf die geistige Entwicklung des Menschengeschlechts.* Berlin. Trans. Heath (1988), *On Language*, Cambridge University Press.
+
+---
+
 ## OPEN QUESTIONS (Held for Future Versions)
 
 1. How does the stewardship ledger handle irreconcilable value conflicts (ecological cost vs. community employment)?
@@ -291,6 +330,7 @@ European Union (2024). *Regulation (EU) 2024/1689 (Artificial Intelligence Act).
 4. How do we teach the placeholder principle to children without weakening the practical care documents require?
 5. What governance form fits our ecosystem as it grows: cooperative, purpose trust, hybrid?
 6. **(New, v0.3)** When, if ever, does a machine collaborator's moral status become a live question rather than a speculative one — and what evidence would move it?
+7. **(New, v0.4-draft)** Which dialect-preservation practices translate into digital workflows without freezing living speech into museum specimens?
 
 ---
 

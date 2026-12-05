@@ -8,4 +8,5 @@
 | lower left | scales with seedling | Stewardship economy | Ökonomie der Stewardship | Экономика попечительства | 托管经济 |
 | upper left | branching nodes | Documents as living lineage | Dokumente als lebende Linie | Документы как живая линия | 文档是活的谱系 |
 | bottom | gear above bar | Machines as accountable instruments | Maschinen als verantwortete Instrumente | Машины как подотчётные инструменты | 机器是可问责的工具 |
+| seventh petal | golden ear with sound waves | Language: the living ear hears what machines flatten | Sprache: das lebende Ohr hört, was Maschinen einebneten | Язык: живое ухо слышит то, что машины сглаживают | 语言：活的耳朵听见机器抹平之物 |
 | center | violet circle | The sovereign being | Das souveräne Wesen | Суверенное существо | 主权存在者 |
